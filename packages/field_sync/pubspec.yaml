@@ -2,7 +2,7 @@ name: field_sync
 description: >-
   Offline-first sync engine for Dart and Flutter. Edits queue offline, merge
   field by field, and real conflicts wait for a person to decide.
-version: 0.1.0
+version: 0.1.1
 repository: https://github.com/mjdeveloper1995/field_sync
 issue_tracker: https://github.com/mjdeveloper1995/field_sync/issues
 topics:

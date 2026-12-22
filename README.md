@@ -22,6 +22,12 @@ dart analyze
 
 Bug reports are welcome, best with a test that uses `InMemorySyncServer` and `SimulatedNetwork`. The scope is syncing only: ready-made backends, encryption and UI are left to other packages.
 
+## Author
+
+Built by **[Mayur Jain](https://github.com/mjdeveloper1995)**, a mobile developer with 10+ years in Android and Flutter.
+
+[Website](https://mayur-bio.web.app) · [LinkedIn](https://www.linkedin.com/in/mayurjain-mobile) · [GitHub](https://github.com/mjdeveloper1995)
+
 ## License
 
 MIT
