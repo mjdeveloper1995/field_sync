@@ -166,3 +166,9 @@ void main() {
 ## A full app
 
 [FieldLog](https://github.com/mjdeveloper1995/flutter-offline-field-app) is an open-source Flutter app for field inspections. This package started as its sync engine.
+
+## Author
+
+Built by **[Mayur Jain](https://github.com/mjdeveloper1995)**, a mobile developer with 10+ years in Android and Flutter.
+
+[Website](https://mayur-bio.web.app) · [LinkedIn](https://www.linkedin.com/in/mayurjain-mobile) · [GitHub](https://github.com/mjdeveloper1995)

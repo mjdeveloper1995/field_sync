@@ -31,3 +31,9 @@ There is no code to generate. Everything else is described in the [`field_sync` 
 - Open the file only once at a time. A second store on the same file doesn't notice the changes of the first.
 - The file is not encrypted. If you need that, pass an executor for an encrypted database.
 - Fields are saved as JSON, so you can't query single fields with SQL.
+
+## Author
+
+Built by **[Mayur Jain](https://github.com/mjdeveloper1995)**, a mobile developer with 10+ years in Android and Flutter.
+
+[Website](https://mayur-bio.web.app) · [LinkedIn](https://www.linkedin.com/in/mayurjain-mobile) · [GitHub](https://github.com/mjdeveloper1995)
