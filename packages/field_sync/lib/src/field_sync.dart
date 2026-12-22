@@ -212,6 +212,9 @@ class FieldSync {
   ///
   /// Problems with the network or the server are in the report and don't
   /// throw. If a pass is running already, this waits for that one.
+  ///
+  /// A change that failed a moment ago is left out until its
+  /// [QueueItem.nextAttemptAt].
   Future<SyncReport> syncNow() async {
     if (_disposed) throw StateError('FieldSync was disposed');
     _wake?.cancel();

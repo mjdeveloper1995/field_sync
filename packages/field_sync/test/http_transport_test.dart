@@ -94,15 +94,17 @@ void main() {
     expect((await queued()).attempts, 0);
   });
 
-  test('a server error is tried again, a 422 fails at once', () async {
+  test('a server error is tried again later', () async {
     await sync.collection('jobs').create({'title': 'Lift'});
     forcedStatus = 503;
     await sync.syncNow();
     expect((await queued()).attempts, 1);
     expect((await queued()).hasFailed, isFalse);
+  });
 
+  test('a 422 fails at once', () async {
+    await sync.collection('jobs').create({'title': 'Lift'});
     forcedStatus = 422;
-    await sync.retryFailed();
     await sync.syncNow();
     expect((await queued()).hasFailed, isTrue);
   });
