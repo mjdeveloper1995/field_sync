@@ -1,0 +1,26 @@
+name: field_sync_drift
+description: >-
+  Saves field_sync data on the device in a SQLite database, using Drift. For
+  offline-first Flutter and Dart apps.
+version: 0.1.0
+repository: https://github.com/mjdeveloper1995/field_sync
+issue_tracker: https://github.com/mjdeveloper1995/field_sync/issues
+topics:
+  - offline
+  - offline-first
+  - sync
+  - drift
+  - sqlite
+
+environment:
+  sdk: ^3.10.0
+
+resolution: workspace
+
+dependencies:
+  drift: ^2.28.0
+  field_sync: ^0.1.0
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.0

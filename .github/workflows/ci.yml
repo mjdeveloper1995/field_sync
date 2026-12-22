@@ -1,0 +1,36 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        sdk: [stable, '3.10.0']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dart-lang/setup-dart@v1
+        with:
+          sdk: ${{ matrix.sdk }}
+      - run: dart pub get
+      - run: dart format --output=none --set-exit-if-changed .
+        if: matrix.sdk == 'stable'
+      - run: dart analyze --fatal-infos
+      - run: dart test
+        working-directory: packages/field_sync
+      - run: dart test
+        working-directory: packages/field_sync_drift
+      - run: dart run example/field_sync_example.dart
+        working-directory: packages/field_sync
+      - run: dart run example/field_sync_drift_example.dart
+        working-directory: packages/field_sync_drift
+      - run: dart pub publish --dry-run
+        if: matrix.sdk == 'stable'
+        working-directory: packages/field_sync

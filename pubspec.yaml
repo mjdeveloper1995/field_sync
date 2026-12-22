@@ -1,0 +1,9 @@
+name: field_sync_workspace
+publish_to: none
+
+environment:
+  sdk: ^3.10.0
+
+workspace:
+  - packages/field_sync
+  - packages/field_sync_drift
